@@ -19,6 +19,14 @@ Facts below are as of Nov 2026.
 - [How to search old Claude chats (and ChatGPT, Gemini, Grok)](https://lgdventures.dev/chatcairn/guides/search-old-claude-chats.html)
 - [ChatGPT and Claude to Obsidian: notes and tasks](https://lgdventures.dev/chatcairn/guides/chatgpt-claude-to-obsidian.html)
 
+## Guides (MeetCrate)
+
+- [All guides](https://lgdventures.dev/meetcrate/guides/)
+- [How to move Read AI meetings into Notion](https://lgdventures.dev/meetcrate/guides/read-ai-to-notion/)
+- [How to move Read AI meetings into Obsidian](https://lgdventures.dev/meetcrate/guides/read-ai-to-obsidian/)
+- [How to back up Read AI meetings before downgrading](https://lgdventures.dev/meetcrate/guides/backup-read-ai-before-downgrading/)
+- [How to move Fathom meetings into Notion and Obsidian](https://lgdventures.dev/meetcrate/guides/fathom-to-notion-obsidian/)
+
 ## Policies
 
 - [Privacy](https://lgdventures.dev/privacy.html) · [Terms](https://lgdventures.dev/terms.html)
