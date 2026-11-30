@@ -26,6 +26,7 @@ Facts below are as of Nov 2026.
 - [How to move Read AI meetings into Obsidian](https://lgdventures.dev/meetcrate/guides/read-ai-to-obsidian/)
 - [How to back up Read AI meetings before downgrading](https://lgdventures.dev/meetcrate/guides/backup-read-ai-before-downgrading/)
 - [How to move Fathom meetings into Notion and Obsidian](https://lgdventures.dev/meetcrate/guides/fathom-to-notion-obsidian/)
+- [Cómo exportar transcripciones de Google Meet (Read AI y Fathom), en español](https://lgdventures.dev/meetcrate/guides/exportar-transcripciones-google-meet/)
 
 ## Policies
 
