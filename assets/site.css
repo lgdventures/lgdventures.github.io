@@ -336,3 +336,9 @@ section{position:relative}
   .search .caret{animation:none}
 }
 @media print{.nav,.footer nav,.hero::before,.hero::after{display:none}body{background:#fff;color:#000}}
+
+/* Polar customer-portal links in checkout fine print and FAQs (T-216). */
+a[href^="https://polar.sh/lgd-ventures/portal"]{color:var(--accent-ink);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;border-radius:4px;transition:color .16s var(--ease)}
+a[href^="https://polar.sh/lgd-ventures/portal"]:hover{color:var(--accent)}
+a[href^="https://polar.sh/lgd-ventures/portal"]:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){a[href^="https://polar.sh/lgd-ventures/portal"]{transition:none}}

@@ -139,12 +139,12 @@
         <article class="card reveal"><h3>BackTrail Pro</h3><ul><li>Bulk close in Sites and Duplicates beyond the free 60</li><li>Closed tabs kept 90 days, with their history</li><li>One license key, up to 3 browsers</li></ul><p class="pro-price">USD 15<small>one-time payment · no subscription · up to 3 browsers</small></p>
           <div class="pro-cta">
             <p data-pro="soon" hidden><strong>BackTrail Pro: coming very soon.</strong> Install the free version now; Pro unlocks in the same extension with a license key.</p>
-            <div data-pro="buy"><a class="btn btn-accent" href="https://lgdventures.lemonsqueezy.com/checkout/buy/1a82bf60-160d-48db-bd02-e327ce9902d3" rel="noopener" data-pro-checkout>Buy BackTrail Pro, USD 15</a><p>Secure checkout by Lemon Squeezy, our merchant of record. Your license key arrives by email: open BackTrail, click “Pro” at the bottom and paste it. 14-day refund on request.</p></div>
+            <div data-pro="buy"><a class="btn btn-accent" href="https://buy.polar.sh/polar_cl_6FDahv54IfwiE6M6SBq6GBEdMFe1ejC9KYrEQ0soP0j" rel="noopener" data-pro-checkout>Buy BackTrail Pro, USD 15</a><p>Secure checkout by Polar, our merchant of record. Your license key is in your <a href="https://polar.sh/lgd-ventures/portal" rel="noopener">Polar customer portal</a> right after payment: open BackTrail, click “Pro” at the bottom and paste it. 14-day refund on request.</p></div>
           </div>
         </article>
       </div>
-      <p class="pro-note reveal"><a href="https://lgdventures.lemonsqueezy.com/checkout/buy/30ea6bb4-706c-4b71-800e-17178cde147e"><strong>LGD Pro Pack</strong></a>: BackTrail Pro, ChatCairn Pro and MeetCrate Pro, one-time US$79, one key unlocks all three.</p>
-      <p class="pro-note reveal">Only the license key goes over the network (to Lemon Squeezy, to activate it and about once a week to check it). Your history never leaves your browser.</p>
+      <p class="pro-note reveal"><a href="https://buy.polar.sh/polar_cl_qkhV06ShZ4zDLC4vaxCUYKYyJD57wQhTg33qY2aQ2KU"><strong>LGD Pro Pack</strong></a>: BackTrail Pro, ChatCairn Pro and MeetCrate Pro, one-time US$79, one key unlocks all three.</p>
+      <p class="pro-note reveal">Only the license key goes over the network (to the store that sold it, Polar or Lemon Squeezy, to activate it and about once a week to check it). Your history never leaves your browser.</p>
     </div>
   </section>
 
@@ -207,7 +207,7 @@
 /* BackTrail Pro (#pro): the buy button is static in the HTML (live default, works without JS); /backtrail/config.js PRO_AVAILABLE false = "coming very soon", no buy button. */
 (function () {
   var C = window.BACKTRAIL; if (!C) return; /* config.js missing: keep the static live defaults */
-  var on = C.PRO_AVAILABLE === true && /^https:\/\/lgdventures\.lemonsqueezy\.com\/checkout\/buy\//.test(C.PRO_CHECKOUT_URL || '');
+  var on = C.PRO_AVAILABLE === true && /^https:\/\/(buy\.polar\.sh\/polar_cl_|lgdventures\.lemonsqueezy\.com\/checkout\/buy\/)/.test(C.PRO_CHECKOUT_URL || '');
   document.querySelectorAll('[data-pro="buy"]').forEach(function (x) { x.hidden = !on; });
   document.querySelectorAll('[data-pro="soon"]').forEach(function (x) { x.hidden = on; });
   if (on) document.querySelectorAll('[data-pro-checkout]').forEach(function (a) { a.href = C.PRO_CHECKOUT_URL; });
@@ -216,5 +216,6 @@
 <script src="/backtrail/aff.js"></script>
 <script src="/assets/site.js" defer></script>
 <script data-goatcounter="https://lgdventures.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="/assets/polar-pass.js"></script>
 </body>
 </html>
