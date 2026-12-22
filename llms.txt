@@ -27,6 +27,9 @@ Facts below are as of Nov 2026.
 - [How to back up Read AI meetings before downgrading](https://lgdventures.dev/meetcrate/guides/backup-read-ai-before-downgrading/)
 - [How to move Fathom meetings into Notion and Obsidian](https://lgdventures.dev/meetcrate/guides/fathom-to-notion-obsidian/)
 - [Cómo exportar transcripciones de Google Meet (Read AI y Fathom), en español](https://lgdventures.dev/meetcrate/guides/exportar-transcripciones-google-meet/)
+- [How to cancel Read AI and keep your transcripts](https://lgdventures.dev/meetcrate/guides/cancel-read-ai/)
+- [Switching from Read AI: take your meeting history with you](https://lgdventures.dev/meetcrate/guides/switch-from-read-ai/)
+- [How long does Read AI keep your meetings?](https://lgdventures.dev/meetcrate/guides/read-ai-data-retention/)
 
 ## Policies
 
